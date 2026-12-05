@@ -1,6 +1,8 @@
 # Hi, I’m Parrv Chhibber
 
-I’m interested in how software can help people decide what to trust online. That’s what drew me to projects like Pehchaan, a bilingual scam-safety companion for older adults and their families, and Shady, a demo that looks for signs of AI-generated content. I work with Python and TypeScript to turn those ideas into web apps people can try.
+I’m Parrv Chhibber, a developer building web apps with TypeScript and Next.js, APIs with Python and FastAPI, and command-line tools in Python. I also work with SQL and C, and I’m exploring AI, machine learning, and data science through projects in multilingual text analysis and AI-generated content detection.
+
+[UPDATES](https://github.com/parrvchhibber54-source/updates) is a Smart India Hackathon 2026 prototype that analyzes public conversations in English, Hindi, and Hinglish to surface sentiment and show how topics gain traction over time. My other projects include [Pehchaan](https://github.com/parrvchhibber54-source/pehchaan), a bilingual scam-safety companion for older adults and their families, [Shady](https://github.com/parrvchhibber54-source/Shady), a demo that looks for signs of AI generation in text, images, audio, and video, and a [Flight Verification System](https://github.com/parrvchhibber54-source/flight-verification-system) for checking flight tickets and Aadhaar details.
 
 ## Featured projects
 

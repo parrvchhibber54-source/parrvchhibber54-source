@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I’m Parrv Chhibber
 
-<!--
-**parrvchhibber54-source/parrvchhibber54-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical tools for online safety and verification. My projects explore how software can help people spot scams, assess digital content, and check travel documents.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does |
+| --- | --- |
+| [Pehchaan](https://github.com/parrvchhibber54-source/pehchaan) | A bilingual, accessibility-first scam safety companion for older adults and their families. |
+| [Shady](https://github.com/parrvchhibber54-source/Shady) | A Next.js and FastAPI portfolio demo that analyzes images, English text, voice, and video for signs of AI-generated content. |
+| [Flight Verification System](https://github.com/parrvchhibber54-source/flight-verification-system) | A web project for travel companies to verify flight tickets and Aadhaar details. |
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/parrv-chhibber-00397137a)

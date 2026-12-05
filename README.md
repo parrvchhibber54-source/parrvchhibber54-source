@@ -1,6 +1,6 @@
 # Hi, I’m Parrv Chhibber
 
-I build practical tools for online safety and verification. My projects explore how software can help people spot scams, assess digital content, and check travel documents.
+I’m interested in how software can help people decide what to trust online. That’s what drew me to projects like Pehchaan, a bilingual scam-safety companion for older adults and their families, and Shady, a demo that looks for signs of AI-generated content. I work with Python and TypeScript to turn those ideas into web apps people can try.
 
 ## Featured projects
 
